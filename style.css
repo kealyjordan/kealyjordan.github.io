@@ -1,0 +1,28 @@
+
+/* Website background */
+body {
+    background-color: #E9E2D5;
+    font-family: Arial, sans-serif;
+    color: #182D40;
+}
+
+/* Main heading */
+h1 {
+    font-size: 40px;
+    color: #182D40;
+    text-align: center;
+}
+
+/* Buttons */
+button {
+    background-color: #182D40;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Sections */
+section {
+    padding: 60px 30px;
+}
