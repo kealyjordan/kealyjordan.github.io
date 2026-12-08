@@ -1,82 +1,97 @@
 
-// ==============================
-// KEALY JORDAN PORTFOLIO
-// Interactive Features
-// ==============================
+// =====================================
+// KEALY JORDAN — PORTFOLIO INTERACTIONS
+// =====================================
 
-// Dark Mode Toggle
+// DARK MODE
 
 const themeButton = document.getElementById("theme-toggle");
 
-themeButton.addEventListener("click", function () {
+themeButton.addEventListener("click", () => {
     document.body.classList.toggle("dark-mode");
 
-    if (document.body.classList.contains("dark-mode")) {
-        themeButton.textContent = "☀";
-        themeButton.setAttribute("aria-label", "Switch to light mode");
-    } else {
-        themeButton.textContent = "☾";
-        themeButton.setAttribute("aria-label", "Switch to dark mode");
+    const darkMode = document.body.classList.contains("dark-mode");
+
+    themeButton.textContent = darkMode ? "☀" : "☾";
+
+    themeButton.setAttribute(
+        "aria-label",
+        darkMode ? "Switch to light mode" : "Switch to dark mode"
+    );
+
+    try {
+        localStorage.setItem("portfolio-theme", darkMode ? "dark" : "light");
+    } catch (error) {
+        // The website still works if storage is unavailable.
     }
 });
 
-// Mobile Navigation
+// RESTORE THEME PREFERENCE
+
+try {
+    const savedTheme = localStorage.getItem("portfolio-theme");
+
+    if (savedTheme === "dark") {
+        document.body.classList.add("dark-mode");
+        themeButton.textContent = "☀";
+        themeButton.setAttribute("aria-label", "Switch to light mode");
+    }
+} catch (error) {
+    // Use the default light theme.
+}
+
+// MOBILE NAVIGATION
 
 const menuButton = document.getElementById("menu-toggle");
 const navigation = document.getElementById("nav-links");
 
-menuButton.addEventListener("click", function () {
-    navigation.classList.toggle("active");
-
-    const isOpen = navigation.classList.contains("active");
+menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("active");
 
     menuButton.setAttribute("aria-expanded", isOpen);
     menuButton.setAttribute(
         "aria-label",
         isOpen ? "Close navigation" : "Open navigation"
     );
-
-    menuButton.textContent = isOpen ? "✕" : "☰";
 });
 
-// Close mobile menu after selecting a link
+// CLOSE MENU WHEN A LINK IS SELECTED
 
-document.querySelectorAll(".nav-links a").forEach(function (link) {
-    link.addEventListener("click", function () {
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
         navigation.classList.remove("active");
-        menuButton.textContent = "☰";
         menuButton.setAttribute("aria-expanded", "false");
         menuButton.setAttribute("aria-label", "Open navigation");
     });
 });
 
-// Scroll Reveal Animation
+// SUBTLE SCROLL ANIMATIONS
 
-const sections = document.querySelectorAll(
-    ".section-heading, .about-content, .timeline-item, " +
-    ".experience-card, .leadership-card, .skill-group, .project-card"
+const animatedElements = document.querySelectorAll(
+    ".section-heading, .about-main, .about-details, " +
+    ".education-entry, .experience-entry, .leadership-entry, " +
+    ".skill-column, .project-entry"
 );
 
-sections.forEach(function (section) {
-    section.classList.add("reveal");
-});
-
-const observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-        }
+if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
     });
-}, {
-    threshold: 0.12
-});
 
-sections.forEach(function (section) {
-    observer.observe(section);
-});
+    animatedElements.forEach(element => {
+        element.classList.add("reveal");
+        observer.observe(element);
+    });
+}
 
-// Automatically Update Copyright Year
+// AUTOMATIC COPYRIGHT YEAR
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
