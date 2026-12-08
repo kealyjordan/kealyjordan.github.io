@@ -4,22 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Kealy Jordan's professional portfolio. Baylor University finance and management student interested in business, leadership, and service.">
-    <title>Kealy Jordan | Professional Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+
+    <meta name="description" content="Kealy Jordan — Baylor University finance and management student. Explore my professional experience, leadership, education, and projects.">
+
+    <title>Kealy Jordan | Portfolio</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <nav class="navbar">
-        <a href="#home" class="logo">KJ.</a>
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="#home">KJ<span>.</span></a>
 
-        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-            ☰
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span>
         </button>
 
         <div class="nav-links" id="nav-links">
@@ -27,315 +33,470 @@
             <a href="#education">Education</a>
             <a href="#experience">Experience</a>
             <a href="#leadership">Leadership</a>
-            <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </div>
 
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+        <button class="theme-toggle" id="theme-toggle"
+            aria-label="Switch to dark mode">☾</button>
     </nav>
 </header>
 
 <main>
 
-<section id="home" class="hero">
-    <div class="hero-content">
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-copy">
         <p class="eyebrow">BAYLOR UNIVERSITY · FINANCE & MANAGEMENT</p>
-        <h1>Hello, I'm <span>Kealy Jordan.</span></h1>
-        <h2>Building connections. Leading with purpose. Creating impact.</h2>
+
+        <h1>
+            Hello, I'm<br>
+            <span>Kealy Jordan.</span>
+        </h1>
+
+        <div class="hero-line"></div>
+
         <p class="hero-description">
-            I am a Baylor University student passionate about business,
-            leadership, service, and creating meaningful relationships.
-            I strive to bring curiosity, dedication, and a people-first
-            mindset to everything I do.
+            A business student, relationship builder, and aspiring
+            professional with an interest in finance, management,
+            leadership, and making a meaningful impact.
         </p>
-        <div class="hero-buttons">
-            <a href="#about" class="button primary-button">Get to Know Me</a>
-            <a href="#contact" class="button secondary-button">Let's Connect</a>
+
+        <div class="hero-actions">
+            <a href="#about" class="button button-dark">Explore My Portfolio</a>
+            <a href="resume.pdf" class="text-link" download>
+                Download Resume <span>↗</span>
+            </a>
+        </div>
+
+        <p class="hero-location">RALEIGH, NORTH CAROLINA · CURRENTLY IN WACO, TEXAS</p>
+    </div>
+
+    <div class="hero-photo-wrap">
+        <img
+            src="headshot.jpg"
+            alt="Professional portrait of Kealy Jordan"
+            class="hero-photo"
+            onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';"
+        >
+
+        <div class="photo-placeholder" id="photo-placeholder">
+            <span>KJ</span>
+            <p>YOUR PROFESSIONAL PHOTO</p>
+        </div>
+
+        <div class="photo-caption">
+            <span>01 / 07</span>
+            <span>GET TO KNOW ME</span>
         </div>
     </div>
 
-    <div class="hero-decoration">
-        <div class="initials">KJ</div>
-        <p>Curiosity · Leadership · Purpose</p>
+    <div class="hero-bottom">
+        <span>BUSINESS · LEADERSHIP · SERVICE</span>
+        <a href="#about">SCROLL TO EXPLORE ↓</a>
     </div>
 </section>
 
-<section id="about" class="section">
+<!-- ABOUT -->
+
+<section class="section about-section" id="about">
+    <div class="section-label">
+        <span>01</span>
+        <span>THE PERSON BEHIND THE PORTFOLIO</span>
+    </div>
+
     <div class="section-heading">
         <p class="eyebrow">A LITTLE ABOUT ME</p>
-        <h2>More Than a Major</h2>
+        <h2>More than a <em>major.</em></h2>
     </div>
 
-    <div class="about-content">
-        <div>
-            <h3>My Story</h3>
-            <p>
-                Originally from Raleigh, North Carolina, I made the move
-                to Waco, Texas, to attend Baylor University. I am currently
-                pursuing a Bachelor of Business Administration in Finance
-                and Management, where I am developing my understanding of
-                business, financial operations, and organizational leadership.
+    <div class="about-layout">
+        <div class="about-main">
+            <p class="intro-paragraph">
+                I believe that meaningful work begins with meaningful
+                relationships.
             </p>
+
             <p>
-                I enjoy opportunities that allow me to connect with people,
-                take initiative, and contribute to something bigger than
-                myself. Through my work, campus involvement, and community
-                leadership, I have learned the importance of communication,
-                adaptability, and being dependable.
+                Originally from Raleigh, North Carolina, I moved to
+                Waco, Texas, to attend Baylor University. I am pursuing
+                a Bachelor of Business Administration in Finance and
+                Management, where I am building a foundation in business,
+                financial operations, and organizational leadership.
             </p>
+
             <p>
-                Outside the classroom, I value serving others, building
-                relationships, and growing through new experiences. I hope
-                to carry these values into my future career and wherever
-                life takes me.
+                My experiences in the workplace, on campus, and in my
+                community have taught me the importance of communication,
+                adaptability, and taking initiative. I enjoy opportunities
+                that challenge me to learn, collaborate, and contribute
+                to something bigger than myself.
+            </p>
+
+            <p>
+                Outside the classroom, I value serving others, investing
+                in relationships, and embracing new experiences. I hope
+                to bring those same values into my professional career.
             </p>
         </div>
 
-        <div class="about-card">
-            <p class="card-label">A FEW THINGS ABOUT ME</p>
-            <div class="fact">
-                <span>01</span>
-                <p>Originally from Raleigh, North Carolina</p>
+        <aside class="about-details">
+            <div class="detail-item">
+                <span class="detail-number">01</span>
+                <div>
+                    <h3>Where I'm From</h3>
+                    <p>Raleigh, North Carolina</p>
+                </div>
             </div>
-            <div class="fact">
-                <span>02</span>
-                <p>Currently studying at Baylor University</p>
+
+            <div class="detail-item">
+                <span class="detail-number">02</span>
+                <div>
+                    <h3>Where I Study</h3>
+                    <p>Baylor University · Waco, Texas</p>
+                </div>
             </div>
-            <div class="fact">
-                <span>03</span>
-                <p>Passionate about leadership and service</p>
+
+            <div class="detail-item">
+                <span class="detail-number">03</span>
+                <div>
+                    <h3>What Interests Me</h3>
+                    <p>Finance, management, and business operations</p>
+                </div>
             </div>
-            <div class="fact">
-                <span>04</span>
-                <p>Interested in finance, management, and operations</p>
+
+            <div class="detail-item">
+                <span class="detail-number">04</span>
+                <div>
+                    <h3>What Matters to Me</h3>
+                    <p>Faith, service, relationships, and growth</p>
+                </div>
             </div>
-        </div>
+        </aside>
     </div>
 </section>
 
-<section id="education" class="section alternate">
+<!-- EDUCATION -->
+
+<section class="section education-section" id="education">
+    <div class="section-label">
+        <span>02</span>
+        <span>ACADEMIC BACKGROUND</span>
+    </div>
+
     <div class="section-heading">
-        <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
-        <h2>Education</h2>
+        <p class="eyebrow">MY FOUNDATION</p>
+        <h2>Education & <em>learning.</em></h2>
     </div>
 
-    <div class="timeline">
-        <div class="timeline-item">
-            <div class="timeline-date">August 2026 – May 2029</div>
-            <div class="timeline-card">
-                <h3>Baylor University</h3>
-                <h4>Bachelor of Business Administration</h4>
-                <p>Finance and Management</p>
-                <p>Waco, Texas</p>
-                <p class="small-text">
-                    Developing a foundation in business, financial analysis,
-                    accounting, and organizational management.
-                </p>
-            </div>
-        </div>
+    <div class="education-entry">
+        <div class="entry-date">2026 — 2029</div>
 
-        <div class="timeline-item">
-            <div class="timeline-date">Graduated June 2025</div>
-            <div class="timeline-card">
-                <h3>Enloe High School</h3>
-                <h4>High School Diploma</h4>
-                <p>Raleigh, North Carolina</p>
-            </div>
+        <div class="entry-content">
+            <p class="entry-category">UNDERGRADUATE EDUCATION</p>
+            <h3>Baylor University</h3>
+            <h4>Bachelor of Business Administration</h4>
+            <p>Finance and Management</p>
+            <p class="entry-location">Waco, Texas</p>
+            <p class="entry-description">
+                Developing a foundation in financial analysis,
+                accounting, business operations, and organizational
+                management.
+            </p>
+        </div>
+    </div>
+
+    <div class="education-entry">
+        <div class="entry-date">2021 — 2025</div>
+
+        <div class="entry-content">
+            <p class="entry-category">SECONDARY EDUCATION</p>
+            <h3>Enloe High School</h3>
+            <h4>High School Diploma</h4>
+            <p class="entry-location">Raleigh, North Carolina</p>
         </div>
     </div>
 </section>
 
-<section id="experience" class="section">
+<!-- EXPERIENCE -->
+
+<section class="section experience-section" id="experience">
+    <div class="section-label">
+        <span>03</span>
+        <span>PROFESSIONAL DEVELOPMENT</span>
+    </div>
+
     <div class="section-heading">
         <p class="eyebrow">WHERE I'VE GROWN</p>
-        <h2>Professional Experience</h2>
+        <h2>Professional <em>experience.</em></h2>
     </div>
 
-    <div class="experience-grid">
+    <article class="experience-entry">
+        <div class="experience-meta">
+            <span>JANUARY 2026 — PRESENT</span>
+            <span>LONDON, ENGLAND</span>
+        </div>
 
-        <article class="experience-card">
-            <p class="card-label">JANUARY 2026 – PRESENT</p>
-            <h3>Finance Intern</h3>
-            <h4>Marriott County Hall</h4>
-            <p class="location">London, England</p>
+        <div class="experience-content">
+            <h3>Marriott County Hall</h3>
+            <h4>Finance Intern</h4>
             <p>
-                Gaining professional experience in a hospitality finance
-                environment while developing an understanding of financial
-                operations, organization, and business processes.
+                Gaining professional experience within an international
+                hospitality environment, developing an understanding of
+                financial operations, business processes, and organizational
+                support.
             </p>
-        </article>
+            <div class="tags">
+                <span>Finance</span>
+                <span>Operations</span>
+                <span>Organization</span>
+            </div>
+        </div>
+    </article>
 
-        <article class="experience-card">
-            <p class="card-label">MARCH 2024 – AUGUST 2026</p>
-            <h3>Scooper</h3>
-            <h4>Andia's Ice Cream</h4>
-            <p class="location">Raleigh, North Carolina</p>
+    <article class="experience-entry">
+        <div class="experience-meta">
+            <span>2024 — 2026</span>
+            <span>RALEIGH, NORTH CAROLINA</span>
+        </div>
+
+        <div class="experience-content">
+            <h3>Andia's Ice Cream</h3>
+            <h4>Scooper</h4>
             <ul>
-                <li>Managed monetary transactions and guest interactions professionally.</li>
-                <li>Supported managers in training new hires.</li>
-                <li>Helped maintain efficient operations in a fast-paced environment.</li>
-                <li>Contributed to a team at a shop recognized among USA Today's top 10 ice cream shops for three consecutive years.</li>
+                <li>
+                    Managed monetary transactions and guest interactions
+                    with professionalism and attention to detail.
+                </li>
+                <li>
+                    Supported managers in training new employees and
+                    maintaining efficient daily operations.
+                </li>
+                <li>
+                    Contributed to a team recognized among USA Today's
+                    top 10 ice cream shops for three consecutive years.
+                </li>
             </ul>
-        </article>
+            <div class="tags">
+                <span>Customer Service</span>
+                <span>Teamwork</span>
+                <span>Training</span>
+            </div>
+        </div>
+    </article>
 
-        <article class="experience-card">
-            <p class="card-label">2019 – 2026</p>
-            <h3>Childcare Provider</h3>
-            <h4>Self-Employed</h4>
-            <p class="location">Raleigh, North Carolina</p>
+    <article class="experience-entry">
+        <div class="experience-meta">
+            <span>2019 — 2026</span>
+            <span>RALEIGH, NORTH CAROLINA</span>
+        </div>
+
+        <div class="experience-content">
+            <h3>Self-Employed</h3>
+            <h4>Childcare Provider</h4>
             <ul>
-                <li>Planned daily routines involving meals, naps, and activities.</li>
-                <li>Provided attentive care for children, pets, and landscaping needs.</li>
-                <li>Communicated with clients and coordinated responsibilities independently.</li>
+                <li>Planned daily routines, activities, meals, and naps.</li>
+                <li>Provided care for children and pets while maintaining household responsibilities.</li>
+                <li>Coordinated with clients and communicated proactively to maintain dependable service.</li>
             </ul>
-        </article>
-
-    </div>
+            <div class="tags">
+                <span>Responsibility</span>
+                <span>Communication</span>
+                <span>Organization</span>
+            </div>
+        </div>
+    </article>
 </section>
 
-<section id="leadership" class="section alternate">
+<!-- LEADERSHIP -->
+
+<section class="section leadership-section" id="leadership">
+    <div class="section-label">
+        <span>04</span>
+        <span>LEADERSHIP & COMMUNITY</span>
+    </div>
+
     <div class="section-heading">
-        <p class="eyebrow">SERVING & LEADING OTHERS</p>
-        <h2>Leadership & Community</h2>
+        <p class="eyebrow">BEYOND THE CLASSROOM</p>
+        <h2>Leading with <em>purpose.</em></h2>
     </div>
 
-    <div class="leadership-grid">
+    <article class="leadership-entry">
+        <div class="leadership-top">
+            <span class="entry-category">COMMUNITY LEADERSHIP</span>
+            <span class="entry-date">WACO, TEXAS</span>
+        </div>
 
-        <article class="leadership-card">
-            <div class="leadership-icon">♡</div>
-            <p class="card-label">COMMUNITY LEADERSHIP</p>
-            <h3>Young Life</h3>
-            <h4>Student Leader</h4>
-            <p class="location">China Spring High School · Waco, Texas</p>
-            <p>
-                Invest in the lives of high school students through
-                mentorship, relationship-building, and consistent
-                involvement in their everyday lives.
-            </p>
-            <ul>
-                <li>Build meaningful relationships with students.</li>
-                <li>Organize and facilitate events throughout the school year.</li>
-                <li>Encourage community, personal growth, and engagement.</li>
-                <li>Share the Christian faith through service and relationships.</li>
-            </ul>
-        </article>
+        <h3>Young Life</h3>
+        <h4>Student Leader · China Spring High School</h4>
 
-        <article class="leadership-card">
-            <div class="leadership-icon">✦</div>
-            <p class="card-label">CAMPUS LEADERSHIP</p>
-            <h3>Baylor University</h3>
-            <h4>Welcome Week Leader</h4>
-            <p class="location">Waco, Texas · August 2026</p>
-            <ul>
-                <li>Led approximately 20 Baylor freshmen through Welcome Week activities and campus traditions.</li>
-                <li>Assisted with event setup, check-in, and daily schedules.</li>
-                <li>Helped contribute to Baylor's top 10 ranking in First-Year Experiences.</li>
-            </ul>
-        </article>
+        <p>
+            Invest in the lives of high school students through
+            mentorship, consistent involvement, and meaningful
+            relationships.
+        </p>
 
-    </div>
+        <ul>
+            <li>Build relationships with students through involvement in their everyday lives.</li>
+            <li>Organize and facilitate events throughout the school year.</li>
+            <li>Foster community, encourage personal growth, and share the Christian faith.</li>
+        </ul>
+    </article>
+
+    <article class="leadership-entry">
+        <div class="leadership-top">
+            <span class="entry-category">CAMPUS LEADERSHIP</span>
+            <span class="entry-date">WACO, TEXAS</span>
+        </div>
+
+        <h3>Baylor University</h3>
+        <h4>Welcome Week Leader</h4>
+
+        <p>
+            Helped introduce incoming students to Baylor's campus
+            community and traditions.
+        </p>
+
+        <ul>
+            <li>Led approximately 20 freshmen through Welcome Week activities.</li>
+            <li>Assisted with event setup, check-in, and daily schedules.</li>
+            <li>Contributed to an engaging and welcoming first-year experience.</li>
+        </ul>
+    </article>
 </section>
 
-<section id="skills" class="section">
+<!-- SKILLS -->
+
+<section class="section skills-section" id="skills">
+    <div class="section-label">
+        <span>05</span>
+        <span>CAPABILITIES</span>
+    </div>
+
     <div class="section-heading">
         <p class="eyebrow">WHAT I BRING TO THE TABLE</p>
-        <h2>Skills & Strengths</h2>
+        <h2>Skills & <em>strengths.</em></h2>
     </div>
 
-    <div class="skills-grid">
-        <div class="skill-group">
+    <div class="skills-layout">
+        <div class="skill-column">
             <h3>Business & Finance</h3>
-            <div class="skill-tags">
-                <span>Microsoft Excel</span>
-                <span>Basic Accounting</span>
-                <span>Financial Analysis</span>
-                <span>Data Analysis</span>
-                <span>Budgeting</span>
-            </div>
+            <p>01 — Microsoft Excel</p>
+            <p>02 — Basic Accounting</p>
+            <p>03 — Financial Analysis</p>
+            <p>04 — Data Analysis</p>
+            <p>05 — Budgeting</p>
         </div>
 
-        <div class="skill-group">
+        <div class="skill-column">
             <h3>Professional</h3>
-            <div class="skill-tags">
-                <span>Communication</span>
-                <span>Customer Service</span>
-                <span>Peer Mentoring</span>
-                <span>Teamwork</span>
-                <span>Organization</span>
-                <span>Leadership</span>
-            </div>
+            <p>01 — Effective Communication</p>
+            <p>02 — Customer Service</p>
+            <p>03 — Peer Mentoring</p>
+            <p>04 — Teamwork</p>
+            <p>05 — Organization</p>
+            <p>06 — Leadership</p>
         </div>
     </div>
 </section>
 
-<section id="projects" class="section alternate">
-    <div class="section-heading">
-        <p class="eyebrow">LEARNING THROUGH EXPERIENCE</p>
-        <h2>Projects & Interests</h2>
+<!-- PROJECTS -->
+
+<section class="section projects-section" id="projects">
+    <div class="section-label">
+        <span>06</span>
+        <span>SELECTED WORK</span>
     </div>
 
-    <div class="projects-grid">
-        <article class="project-card">
-            <p class="card-label">ACADEMIC RESEARCH</p>
+    <div class="section-heading">
+        <p class="eyebrow">LEARNING THROUGH EXPERIENCE</p>
+        <h2>Projects & <em>interests.</em></h2>
+    </div>
+
+    <article class="project-entry">
+        <span class="project-number">01</span>
+        <div>
+            <p class="entry-category">ACADEMIC RESEARCH</p>
             <h3>Food Access & Community Development</h3>
             <p>
-                Researched food insecurity in Southeast Raleigh and explored
-                how public transportation improvements could help residents
-                access grocery stores and essential resources.
+                Researched food insecurity in Southeast Raleigh and
+                explored how public transportation improvements could
+                help residents access grocery stores and essential resources.
             </p>
-            <span class="project-category">Research · Business · Community</span>
-        </article>
+            <span class="project-type">Research · Business · Community</span>
+        </div>
+    </article>
 
-        <article class="project-card">
-            <p class="card-label">GLOBAL EXPERIENCE</p>
-            <h3>International Business & Study Abroad</h3>
+    <article class="project-entry">
+        <span class="project-number">02</span>
+        <div>
+            <p class="entry-category">GLOBAL LEARNING</p>
+            <h3>International Business Perspectives</h3>
             <p>
-                Exploring international perspectives, cultural differences,
-                and the importance of understanding diverse backgrounds
-                in professional and personal environments.
+                Exploring cultural differences and the importance of
+                understanding diverse perspectives in professional
+                and personal environments.
             </p>
-            <span class="project-category">Global Learning · Professional Growth</span>
-        </article>
+            <span class="project-type">Global Learning · Professional Growth</span>
+        </div>
+    </article>
 
-        <article class="project-card">
-            <p class="card-label">PROFESSIONAL DEVELOPMENT</p>
+    <article class="project-entry">
+        <span class="project-number">03</span>
+        <div>
+            <p class="entry-category">PROFESSIONAL DEVELOPMENT</p>
             <h3>Finance & Business Operations</h3>
             <p>
                 Developing practical knowledge of Excel, accounting,
-                budgeting, financial analysis, and organizational
-                operations through coursework and professional experience.
+                budgeting, and financial analysis through coursework
+                and professional experience.
             </p>
-            <span class="project-category">Finance · Management · Technology</span>
-        </article>
-    </div>
+            <span class="project-type">Finance · Management · Technology</span>
+        </div>
+    </article>
 </section>
 
-<section id="contact" class="section contact-section">
-    <p class="eyebrow">LET'S CONNECT</p>
-    <h2>I'd Love to Hear From You.</h2>
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+    <p class="eyebrow">THE NEXT CONVERSATION STARTS HERE</p>
+
+    <h2>Let's connect.</h2>
+
     <p>
-        I'm always interested in meeting new people, learning from
-        different experiences, and exploring future opportunities.
+        I welcome opportunities to connect, learn from others,
+        and explore new professional experiences.
     </p>
 
-    <div class="contact-buttons">
-        <a class="button primary-button"
-           href="mailto:kealyhjordan@gmail.com">Email Me</a>
+    <div class="contact-actions">
+        <a href="mailto:kealyhjordan@gmail.com" class="button button-light">
+            Email Me
+        </a>
 
-        <a class="button secondary-button"
-           href="https://www.linkedin.com/in/kealyjordan"
-           target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        <a href="https://www.linkedin.com/in/kealyjordan"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-link">
+            LinkedIn ↗
+        </a>
+
+        <a href="resume.pdf" download class="contact-link">
+            Resume ↓
+        </a>
     </div>
+
+    <p class="contact-email">KEALYHJordan@GMAIL.COM</p>
 </section>
 
 </main>
 
-<footer>
-    <p>© <span id="year"></span> Kealy Jordan · Built with purpose.</p>
-    <a href="#home">Back to top ↑</a>
+<footer class="footer">
+    <a href="#home" class="footer-logo">KJ.</a>
+    <p>© <span id="year"></span> Kealy Jordan. All rights reserved.</p>
+    <a href="#home">BACK TO TOP ↑</a>
 </footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
